@@ -1,11 +1,11 @@
 {
   "syncMode": "GitHub Actions 定时同步",
-  "lastUpdatedAt": "2026-12-07T00:01:13.440Z",
+  "lastUpdatedAt": "2026-12-07T06:16:49.730Z",
   "sourceCount": 6,
   "liveSourceCount": 6,
-  "liveProductCount": 242,
+  "liveProductCount": 241,
   "failedSourceCount": 1,
-  "note": "已成功抓取 242 个真实产品，1 个来源抓取失败。",
+  "note": "已成功抓取 241 个真实产品，1 个来源抓取失败。",
   "failures": [
     {
       "brand": "洲明",
