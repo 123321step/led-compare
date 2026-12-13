@@ -13,7 +13,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/a25-series/",
-    "lastSeenAt": "2026-12-12T21:35:33.148Z",
+    "lastSeenAt": "2026-12-13T11:42:30.620Z",
     "specs": {
       "点间距": "10 mm",
       "箱体尺寸": "-",
@@ -37,7 +37,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/a25-series/",
-    "lastSeenAt": "2026-12-12T21:35:33.148Z",
+    "lastSeenAt": "2026-12-13T11:42:30.620Z",
     "specs": {
       "点间距": "4 mm",
       "箱体尺寸": "-",
@@ -61,7 +61,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/a25-series/",
-    "lastSeenAt": "2026-12-12T21:35:33.148Z",
+    "lastSeenAt": "2026-12-13T11:42:30.620Z",
     "specs": {
       "点间距": "6 mm",
       "箱体尺寸": "-",
@@ -85,7 +85,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/a25-series/",
-    "lastSeenAt": "2026-12-12T21:35:33.148Z",
+    "lastSeenAt": "2026-12-13T11:42:30.620Z",
     "specs": {
       "点间距": "8 mm",
       "箱体尺寸": "-",
@@ -93,6 +93,32 @@
       "刷新率": "-",
       "维护方式": "-",
       "系列类型": "Outdoor"
+    }
+  },
+  {
+    "id": "absen-a55-series",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "A55 Series",
+    "model": "A55 Series",
+    "application": "高端显示 / 微间距",
+    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Micro LED",
+      "Flip-chip",
+      "COB",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/a55-series/",
+    "lastSeenAt": "2026-12-13T11:44:43.759Z",
+    "specs": {
+      "点间距": "-",
+      "箱体尺寸": "-",
+      "亮度": "700 nits",
+      "刷新率": "-",
+      "维护方式": "前维护",
+      "系列类型": "Micro LED"
     }
   },
   {
@@ -109,7 +135,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/a99-series/",
-    "lastSeenAt": "2026-12-12T21:35:57.088Z",
+    "lastSeenAt": "2026-12-13T11:42:56.016Z",
     "specs": {
       "点间距": "10 mm",
       "箱体尺寸": "1600 x 900 x 129 mm",
@@ -133,7 +159,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/a99-series/",
-    "lastSeenAt": "2026-12-12T21:35:57.088Z",
+    "lastSeenAt": "2026-12-13T11:42:56.016Z",
     "specs": {
       "点间距": "6.25 mm",
       "箱体尺寸": "1600 x 900 x 129 mm",
@@ -150,14 +176,14 @@
     "series": "AE Max Series",
     "model": "AE Max Series 3.9",
     "application": "租赁演出 / 活动显示",
-    "summary": "[Skip to content](https://www.absen.com/product/ae-max-series/#main)",
+    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
     "tags": [
       "真实抓取",
       "Rental",
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/ae-max-series/",
-    "lastSeenAt": "2026-12-12T21:36:32.087Z",
+    "lastSeenAt": "2026-12-13T11:43:53.998Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "-",
@@ -174,14 +200,14 @@
     "series": "AE Max Series",
     "model": "AE Max Series 6.9",
     "application": "租赁演出 / 活动显示",
-    "summary": "[Skip to content](https://www.absen.com/product/ae-max-series/#main)",
+    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
     "tags": [
       "真实抓取",
       "Rental",
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/ae-max-series/",
-    "lastSeenAt": "2026-12-12T21:36:32.087Z",
+    "lastSeenAt": "2026-12-13T11:43:53.998Z",
     "specs": {
       "点间距": "6.9 mm",
       "箱体尺寸": "-",
@@ -205,7 +231,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/alt-series/",
-    "lastSeenAt": "2026-12-12T21:37:57.141Z",
+    "lastSeenAt": "2026-12-13T11:45:36.966Z",
     "specs": {
       "点间距": "1.25 mm",
       "箱体尺寸": "600 x 337.5 x 39.5 mm",
@@ -229,7 +255,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/alt-series/",
-    "lastSeenAt": "2026-12-12T21:37:57.141Z",
+    "lastSeenAt": "2026-12-13T11:45:36.966Z",
     "specs": {
       "点间距": "1.56 mm",
       "箱体尺寸": "600 x 337.5 x 39.5 mm",
@@ -255,7 +281,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/aw-pro-series/",
-    "lastSeenAt": "2026-12-12T21:35:46.201Z",
+    "lastSeenAt": "2026-12-13T11:42:48.114Z",
     "specs": {
       "点间距": "1.25 mm",
       "箱体尺寸": "-",
@@ -281,7 +307,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/aw-pro-series/",
-    "lastSeenAt": "2026-12-12T21:35:46.201Z",
+    "lastSeenAt": "2026-12-13T11:42:48.114Z",
     "specs": {
       "点间距": "1.51 mm",
       "箱体尺寸": "-",
@@ -306,7 +332,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/aw-series/",
-    "lastSeenAt": "2026-12-12T21:35:39.567Z",
+    "lastSeenAt": "2026-12-13T11:42:41.655Z",
     "specs": {
       "点间距": "2.5 mm",
       "箱体尺寸": "500 x 500 x 99 mm",
@@ -331,7 +357,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/aw-series/",
-    "lastSeenAt": "2026-12-12T21:35:39.567Z",
+    "lastSeenAt": "2026-12-13T11:42:41.655Z",
     "specs": {
       "点间距": "2.8 mm",
       "箱体尺寸": "500 x 1000 x 99 mm",
@@ -356,7 +382,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/aw-series/",
-    "lastSeenAt": "2026-12-12T21:35:39.567Z",
+    "lastSeenAt": "2026-12-13T11:42:41.655Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "500 x 500 x 99 mm",
@@ -380,7 +406,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/ax-pro-series/",
-    "lastSeenAt": "2026-12-12T21:36:46.799Z",
+    "lastSeenAt": "2026-12-13T11:44:07.351Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -403,7 +429,7 @@
       "Outdoor"
     ],
     "originUrl": "https://www.absen.com/product/c-series/",
-    "lastSeenAt": "2026-12-12T21:36:04.324Z",
+    "lastSeenAt": "2026-12-13T11:43:12.368Z",
     "specs": {
       "点间距": "15.625 mm",
       "箱体尺寸": "500 x 1500 x 77 mm",
@@ -426,7 +452,7 @@
       "Outdoor"
     ],
     "originUrl": "https://www.absen.com/product/c-series/",
-    "lastSeenAt": "2026-12-12T21:36:04.324Z",
+    "lastSeenAt": "2026-12-13T11:43:12.368Z",
     "specs": {
       "点间距": "20 mm",
       "箱体尺寸": "500 x 1500 x 77 mm",
@@ -449,7 +475,7 @@
       "Outdoor"
     ],
     "originUrl": "https://www.absen.com/product/c-series/",
-    "lastSeenAt": "2026-12-12T21:36:04.324Z",
+    "lastSeenAt": "2026-12-13T11:43:12.368Z",
     "specs": {
       "点间距": "31.25 mm",
       "箱体尺寸": "500 x 1500 x 77 mm",
@@ -457,6 +483,58 @@
       "刷新率": "-",
       "维护方式": "-",
       "系列类型": "Outdoor"
+    }
+  },
+  {
+    "id": "absen-cl-v3-series-0-93",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "CL V3 Series",
+    "model": "CL V3 Series 0.93",
+    "application": "室内显示 / 商业显示",
+    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Indoor",
+      "Flip-chip",
+      "COB",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/cl-v3-series/",
+    "lastSeenAt": "2026-12-13T11:42:24.272Z",
+    "specs": {
+      "点间距": "0.93 mm",
+      "箱体尺寸": "600 x 337.5 x 29.8 mm",
+      "亮度": "1600 nits",
+      "刷新率": "7680 Hz",
+      "维护方式": "-",
+      "系列类型": "Indoor"
+    }
+  },
+  {
+    "id": "absen-cl-v3-series-1-25",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "CL V3 Series",
+    "model": "CL V3 Series 1.25",
+    "application": "室内显示 / 商业显示",
+    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Indoor",
+      "Flip-chip",
+      "COB",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/cl-v3-series/",
+    "lastSeenAt": "2026-12-13T11:42:24.272Z",
+    "specs": {
+      "点间距": "1.25 mm",
+      "箱体尺寸": "600 x 337.5 x 29.8 mm",
+      "亮度": "1600 nits",
+      "刷新率": "7680 Hz",
+      "维护方式": "-",
+      "系列类型": "Indoor"
     }
   },
   {
@@ -473,7 +551,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/icon-e-v2/",
-    "lastSeenAt": "2026-12-12T21:37:27.815Z",
+    "lastSeenAt": "2026-12-13T11:45:18.080Z",
     "specs": {
       "点间距": "1.53 mm",
       "箱体尺寸": "-",
@@ -499,7 +577,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/icon-x-4k-series-demo/",
-    "lastSeenAt": "2026-12-12T21:34:38.114Z",
+    "lastSeenAt": "2026-12-13T11:41:33.481Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -525,7 +603,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/icon-x-v2-series-demo/",
-    "lastSeenAt": "2026-12-12T21:34:47.874Z",
+    "lastSeenAt": "2026-12-13T11:41:42.074Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -549,7 +627,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-pro-series/",
-    "lastSeenAt": "2026-12-12T21:35:01.589Z",
+    "lastSeenAt": "2026-12-13T11:42:05.055Z",
     "specs": {
       "点间距": "10.4 mm",
       "箱体尺寸": "-",
@@ -573,7 +651,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-pro-series/",
-    "lastSeenAt": "2026-12-12T21:35:01.589Z",
+    "lastSeenAt": "2026-12-13T11:42:05.055Z",
     "specs": {
       "点间距": "3.91 mm",
       "箱体尺寸": "-",
@@ -597,7 +675,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-pro-series/",
-    "lastSeenAt": "2026-12-12T21:35:01.589Z",
+    "lastSeenAt": "2026-12-13T11:42:05.055Z",
     "specs": {
       "点间距": "6.25 mm",
       "箱体尺寸": "-",
@@ -621,7 +699,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-h-series/",
-    "lastSeenAt": "2026-12-12T21:37:34.400Z",
+    "lastSeenAt": "2026-12-13T11:45:24.477Z",
     "specs": {
       "点间距": "10.4 mm",
       "箱体尺寸": "-",
@@ -645,7 +723,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-h-series/",
-    "lastSeenAt": "2026-12-12T21:37:34.400Z",
+    "lastSeenAt": "2026-12-13T11:45:24.477Z",
     "specs": {
       "点间距": "3.91 mm",
       "箱体尺寸": "-",
@@ -669,7 +747,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-h-series/",
-    "lastSeenAt": "2026-12-12T21:37:34.400Z",
+    "lastSeenAt": "2026-12-13T11:45:24.477Z",
     "specs": {
       "点间距": "6.25 mm",
       "箱体尺寸": "-",
@@ -686,14 +764,14 @@
     "series": "JD-T Plus Series",
     "model": "JD-T Plus Series 10",
     "application": "室内显示 / 商业显示",
-    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "summary": "[Skip to content](https://www.absen.com/product/jd-t-plus-series/#main)",
     "tags": [
       "真实抓取",
       "Indoor",
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-t-plus-series/",
-    "lastSeenAt": "2026-12-12T21:35:08.155Z",
+    "lastSeenAt": "2026-12-13T11:42:09.440Z",
     "specs": {
       "点间距": "10 mm",
       "箱体尺寸": "-",
@@ -710,14 +788,14 @@
     "series": "JD-T Plus Series",
     "model": "JD-T Plus Series 15",
     "application": "室内显示 / 商业显示",
-    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "summary": "[Skip to content](https://www.absen.com/product/jd-t-plus-series/#main)",
     "tags": [
       "真实抓取",
       "Indoor",
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-t-plus-series/",
-    "lastSeenAt": "2026-12-12T21:35:08.155Z",
+    "lastSeenAt": "2026-12-13T11:42:09.440Z",
     "specs": {
       "点间距": "15 mm",
       "箱体尺寸": "-",
@@ -734,14 +812,14 @@
     "series": "JD-T Plus Series",
     "model": "JD-T Plus Series 2.6",
     "application": "室内显示 / 商业显示",
-    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "summary": "[Skip to content](https://www.absen.com/product/jd-t-plus-series/#main)",
     "tags": [
       "真实抓取",
       "Indoor",
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-t-plus-series/",
-    "lastSeenAt": "2026-12-12T21:35:08.155Z",
+    "lastSeenAt": "2026-12-13T11:42:09.440Z",
     "specs": {
       "点间距": "2.6 mm",
       "箱体尺寸": "-",
@@ -758,14 +836,14 @@
     "series": "JD-T Plus Series",
     "model": "JD-T Plus Series 3.9",
     "application": "室内显示 / 商业显示",
-    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "summary": "[Skip to content](https://www.absen.com/product/jd-t-plus-series/#main)",
     "tags": [
       "真实抓取",
       "Indoor",
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-t-plus-series/",
-    "lastSeenAt": "2026-12-12T21:35:08.155Z",
+    "lastSeenAt": "2026-12-13T11:42:09.440Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "-",
@@ -789,7 +867,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-t-series/",
-    "lastSeenAt": "2026-12-12T21:35:15.806Z",
+    "lastSeenAt": "2026-12-13T11:42:15.963Z",
     "specs": {
       "点间距": "10 mm",
       "箱体尺寸": "-",
@@ -813,7 +891,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-t-series/",
-    "lastSeenAt": "2026-12-12T21:35:15.806Z",
+    "lastSeenAt": "2026-12-13T11:42:15.963Z",
     "specs": {
       "点间距": "15.625 mm",
       "箱体尺寸": "-",
@@ -837,7 +915,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-t-series/",
-    "lastSeenAt": "2026-12-12T21:35:15.806Z",
+    "lastSeenAt": "2026-12-13T11:42:15.963Z",
     "specs": {
       "点间距": "2.6 mm",
       "箱体尺寸": "-",
@@ -861,7 +939,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-t-series/",
-    "lastSeenAt": "2026-12-12T21:35:15.806Z",
+    "lastSeenAt": "2026-12-13T11:42:15.963Z",
     "specs": {
       "点间距": "3.1 mm",
       "箱体尺寸": "-",
@@ -885,7 +963,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jd-t-series/",
-    "lastSeenAt": "2026-12-12T21:35:15.806Z",
+    "lastSeenAt": "2026-12-13T11:42:15.963Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "-",
@@ -909,7 +987,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jp-pro-series/",
-    "lastSeenAt": "2026-12-12T21:36:27.972Z",
+    "lastSeenAt": "2026-12-13T11:43:44.802Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -933,7 +1011,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/jp-v2-series/",
-    "lastSeenAt": "2026-12-12T21:37:00.393Z",
+    "lastSeenAt": "2026-12-13T11:44:23.746Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -957,7 +1035,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/k-v4-series/",
-    "lastSeenAt": "2026-12-12T21:34:54.399Z",
+    "lastSeenAt": "2026-12-13T11:41:48.744Z",
     "specs": {
       "点间距": "1.56 mm",
       "箱体尺寸": "500 x 1000 x 39.5 mm",
@@ -981,7 +1059,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/k-v4-series/",
-    "lastSeenAt": "2026-12-12T21:34:54.399Z",
+    "lastSeenAt": "2026-12-13T11:41:48.744Z",
     "specs": {
       "点间距": "1.89 mm",
       "箱体尺寸": "250 x 750 x 39.5 mm",
@@ -1005,7 +1083,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/k-v4-series/",
-    "lastSeenAt": "2026-12-12T21:34:54.399Z",
+    "lastSeenAt": "2026-12-13T11:41:48.744Z",
     "specs": {
       "点间距": "2.5 mm",
       "箱体尺寸": "250 x 500 x 39.5 mm",
@@ -1029,7 +1107,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/k-v4-series/",
-    "lastSeenAt": "2026-12-12T21:34:54.399Z",
+    "lastSeenAt": "2026-12-13T11:41:48.744Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "500 x 1000 x 39.5 mm",
@@ -1037,6 +1115,135 @@
       "刷新率": "7680 Hz",
       "维护方式": "-",
       "系列类型": "Indoor"
+    }
+  },
+  {
+    "id": "absen-klcob-v2-series",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "KLCOB V2 Series",
+    "model": "KLCOB V2 Series",
+    "application": "高端显示 / 微间距",
+    "summary": "![Image 19: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Micro LED",
+      "COB",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/klcob-v2-series/",
+    "lastSeenAt": "2026-12-13T11:44:50.929Z",
+    "specs": {
+      "点间距": "-",
+      "箱体尺寸": "-",
+      "亮度": "-",
+      "刷新率": "-",
+      "维护方式": "-",
+      "系列类型": "Micro LED"
+    }
+  },
+  {
+    "id": "absen-klcob-v3-series-0-78",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "KLCOB V3 Series",
+    "model": "KLCOB V3 Series 0.78",
+    "application": "高端显示 / 微间距",
+    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Micro LED",
+      "Flip-chip",
+      "COB",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/klcob-v3-series/",
+    "lastSeenAt": "2026-12-13T11:44:37.355Z",
+    "specs": {
+      "点间距": "0.78 mm",
+      "箱体尺寸": "-",
+      "亮度": "-",
+      "刷新率": "-",
+      "维护方式": "-",
+      "系列类型": "Micro LED"
+    }
+  },
+  {
+    "id": "absen-klcob-v3-series-0-93",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "KLCOB V3 Series",
+    "model": "KLCOB V3 Series 0.93",
+    "application": "高端显示 / 微间距",
+    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Micro LED",
+      "Flip-chip",
+      "COB",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/klcob-v3-series/",
+    "lastSeenAt": "2026-12-13T11:44:37.355Z",
+    "specs": {
+      "点间距": "0.93 mm",
+      "箱体尺寸": "-",
+      "亮度": "-",
+      "刷新率": "-",
+      "维护方式": "-",
+      "系列类型": "Micro LED"
+    }
+  },
+  {
+    "id": "absen-klcob-v3-series-1-25",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "KLCOB V3 Series",
+    "model": "KLCOB V3 Series 1.25",
+    "application": "高端显示 / 微间距",
+    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Micro LED",
+      "Flip-chip",
+      "COB",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/klcob-v3-series/",
+    "lastSeenAt": "2026-12-13T11:44:37.355Z",
+    "specs": {
+      "点间距": "1.25 mm",
+      "箱体尺寸": "-",
+      "亮度": "-",
+      "刷新率": "-",
+      "维护方式": "-",
+      "系列类型": "Micro LED"
+    }
+  },
+  {
+    "id": "absen-klcob-v3-series-1-56",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "KLCOB V3 Series",
+    "model": "KLCOB V3 Series 1.56",
+    "application": "高端显示 / 微间距",
+    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Micro LED",
+      "Flip-chip",
+      "COB",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/klcob-v3-series/",
+    "lastSeenAt": "2026-12-13T11:44:37.355Z",
+    "specs": {
+      "点间距": "1.56 mm",
+      "箱体尺寸": "-",
+      "亮度": "-",
+      "刷新率": "-",
+      "维护方式": "-",
+      "系列类型": "Micro LED"
     }
   },
   {
@@ -1054,7 +1261,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/m54-demo/",
-    "lastSeenAt": "2026-12-12T21:34:19.688Z",
+    "lastSeenAt": "2026-12-13T11:41:18.284Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -1078,7 +1285,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/mr-series/",
-    "lastSeenAt": "2026-12-12T21:37:07.152Z",
+    "lastSeenAt": "2026-12-13T11:44:30.745Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -1103,7 +1310,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/pl-plus-v2x-series/",
-    "lastSeenAt": "2026-12-12T21:36:18.145Z",
+    "lastSeenAt": "2026-12-13T11:43:31.009Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "500 x 500 x 78 mm",
@@ -1127,7 +1334,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/pl-v2-series/",
-    "lastSeenAt": "2026-12-12T21:36:39.059Z",
+    "lastSeenAt": "2026-12-13T11:44:00.952Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -1151,7 +1358,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/pl-v3-series/",
-    "lastSeenAt": "2026-12-12T21:36:19.370Z",
+    "lastSeenAt": "2026-12-13T11:43:38.373Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "500 x 1000 x 88 mm",
@@ -1175,7 +1382,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/pl-v3-series/",
-    "lastSeenAt": "2026-12-12T21:36:19.370Z",
+    "lastSeenAt": "2026-12-13T11:43:38.373Z",
     "specs": {
       "点间距": "4.8 mm",
       "箱体尺寸": "500 x 500 x 88 mm",
@@ -1201,7 +1408,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/po-pro-v2-demo/",
-    "lastSeenAt": "2026-12-12T21:34:12.388Z",
+    "lastSeenAt": "2026-12-13T11:41:10.071Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -1225,7 +1432,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/po-series/",
-    "lastSeenAt": "2026-12-12T21:37:50.771Z",
+    "lastSeenAt": "2026-12-13T11:45:31.035Z",
     "specs": {
       "点间距": "1.53 mm",
       "箱体尺寸": "-",
@@ -1249,7 +1456,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/po-series/",
-    "lastSeenAt": "2026-12-12T21:37:50.771Z",
+    "lastSeenAt": "2026-12-13T11:45:31.035Z",
     "specs": {
       "点间距": "1.86 mm",
       "箱体尺寸": "-",
@@ -1276,7 +1483,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/sa-series/",
-    "lastSeenAt": "2026-12-12T21:36:11.370Z",
+    "lastSeenAt": "2026-12-13T11:43:18.860Z",
     "specs": {
       "点间距": "1.5 mm",
       "箱体尺寸": "500 x 500 x 80 mm",
@@ -1300,7 +1507,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/vn-series/",
-    "lastSeenAt": "2026-12-12T21:36:53.750Z",
+    "lastSeenAt": "2026-12-13T11:44:17.147Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "-",
@@ -1324,7 +1531,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/vn-series/",
-    "lastSeenAt": "2026-12-12T21:36:53.750Z",
+    "lastSeenAt": "2026-12-13T11:44:17.148Z",
     "specs": {
       "点间距": "4.8 mm",
       "箱体尺寸": "-",
@@ -1348,7 +1555,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/vn-series/",
-    "lastSeenAt": "2026-12-12T21:36:53.750Z",
+    "lastSeenAt": "2026-12-13T11:44:17.148Z",
     "specs": {
       "点间距": "8.3 mm",
       "箱体尺寸": "-",
@@ -1364,71 +1571,47 @@
     "category": "cabinet",
     "series": "X Series",
     "model": "X Series",
-    "application": "会议一体机 / 企业显示",
+    "application": "高端显示 / 微间距",
     "summary": "![Image 19: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
     "tags": [
       "真实抓取",
-      "All-In-One Screen",
+      "Micro LED",
       "COB",
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/x-series/",
-    "lastSeenAt": "2026-12-12T21:37:13.902Z",
+    "lastSeenAt": "2026-12-13T11:44:57.666Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
       "亮度": "-",
       "刷新率": "-",
       "维护方式": "-",
-      "系列类型": "All-In-One Screen"
+      "系列类型": "Micro LED"
     }
   },
   {
-    "id": "absen-x-v2-series-1-25",
+    "id": "absen-x-v2-series",
     "brand": "艾比森",
     "category": "cabinet",
     "series": "X V2 Series",
-    "model": "X V2 Series 1.25",
-    "application": "会议一体机 / 企业显示",
-    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "model": "X V2 Series",
+    "application": "高端显示 / 微间距",
+    "summary": "Redefined Professional All-in-One LED Display",
     "tags": [
       "真实抓取",
-      "All-In-One Screen",
+      "Micro LED",
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/x-v2-series/",
-    "lastSeenAt": "2026-12-12T21:37:20.473Z",
+    "lastSeenAt": "2026-12-13T11:45:04.502Z",
     "specs": {
-      "点间距": "1.25 mm",
+      "点间距": "-",
       "箱体尺寸": "-",
       "亮度": "-",
       "刷新率": "-",
       "维护方式": "-",
-      "系列类型": "All-In-One Screen"
-    }
-  },
-  {
-    "id": "absen-x-v2-series-1-56",
-    "brand": "艾比森",
-    "category": "cabinet",
-    "series": "X V2 Series",
-    "model": "X V2 Series 1.56",
-    "application": "会议一体机 / 企业显示",
-    "summary": "![Image 1: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
-    "tags": [
-      "真实抓取",
-      "All-In-One Screen",
-      "一体机"
-    ],
-    "originUrl": "https://www.absen.com/product/x-v2-series/",
-    "lastSeenAt": "2026-12-12T21:37:20.473Z",
-    "specs": {
-      "点间距": "1.56 mm",
-      "箱体尺寸": "-",
-      "亮度": "-",
-      "刷新率": "-",
-      "维护方式": "-",
-      "系列类型": "All-In-One Screen"
+      "系列类型": "Micro LED"
     }
   },
   {
@@ -1446,7 +1629,7 @@
       "一体机"
     ],
     "originUrl": "https://www.absen.com/product/x136f-demo/",
-    "lastSeenAt": "2026-12-12T21:34:28.733Z",
+    "lastSeenAt": "2026-12-13T11:41:25.857Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -1454,6 +1637,56 @@
       "刷新率": "-",
       "维护方式": "-",
       "系列类型": "Indoor"
+    }
+  },
+  {
+    "id": "absen-xl-series-1-53",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "XL Series",
+    "model": "XL Series 1.53",
+    "application": "高端显示 / 微间距",
+    "summary": "![Image 15: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Micro LED",
+      "Flip-chip",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/xl-series/",
+    "lastSeenAt": "2026-12-13T11:45:11.676Z",
+    "specs": {
+      "点间距": "1.53 mm",
+      "箱体尺寸": "640 x 480 x 60 mm",
+      "亮度": "-",
+      "刷新率": "-",
+      "维护方式": "-",
+      "系列类型": "Micro LED"
+    }
+  },
+  {
+    "id": "absen-xl-series-1-86",
+    "brand": "艾比森",
+    "category": "cabinet",
+    "series": "XL Series",
+    "model": "XL Series 1.86",
+    "application": "高端显示 / 微间距",
+    "summary": "![Image 15: Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)",
+    "tags": [
+      "真实抓取",
+      "Micro LED",
+      "Flip-chip",
+      "一体机"
+    ],
+    "originUrl": "https://www.absen.com/product/xl-series/",
+    "lastSeenAt": "2026-12-13T11:45:11.676Z",
+    "specs": {
+      "点间距": "1.86 mm",
+      "箱体尺寸": "640 x 480 x 60 mm",
+      "亮度": "-",
+      "刷新率": "-",
+      "维护方式": "-",
+      "系列类型": "Micro LED"
     }
   },
   {
@@ -1470,7 +1703,7 @@
       "Receiving Card"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/745",
-    "lastSeenAt": "2026-12-12T21:38:56.736Z",
+    "lastSeenAt": "2026-12-13T11:46:32.947Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1497,7 +1730,7 @@
       "Receiving Card"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/745",
-    "lastSeenAt": "2026-12-12T21:38:56.736Z",
+    "lastSeenAt": "2026-12-13T11:46:32.947Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1524,7 +1757,7 @@
       "Receiving Card"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/725",
-    "lastSeenAt": "2026-12-12T21:38:50.012Z",
+    "lastSeenAt": "2026-12-13T11:46:26.139Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1551,7 +1784,7 @@
       "Cloud Player"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2333",
-    "lastSeenAt": "2026-12-12T21:39:06.838Z",
+    "lastSeenAt": "2026-12-13T11:46:42.766Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1578,7 +1811,7 @@
       "Cloud Player"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2333",
-    "lastSeenAt": "2026-12-12T21:39:06.838Z",
+    "lastSeenAt": "2026-12-13T11:46:42.766Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1605,7 +1838,7 @@
       "Cloud Player"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2242",
-    "lastSeenAt": "2026-12-12T21:39:10.180Z",
+    "lastSeenAt": "2026-12-13T11:46:46.197Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1632,7 +1865,7 @@
       "Cloud Player"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2242",
-    "lastSeenAt": "2026-12-12T21:39:10.180Z",
+    "lastSeenAt": "2026-12-13T11:46:46.197Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1659,7 +1892,7 @@
       "Cloud Player"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2176",
-    "lastSeenAt": "2026-12-12T21:39:05.198Z",
+    "lastSeenAt": "2026-12-13T11:46:41.141Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1686,7 +1919,7 @@
       "Cloud Player"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2176",
-    "lastSeenAt": "2026-12-12T21:39:05.198Z",
+    "lastSeenAt": "2026-12-13T11:46:41.141Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1713,7 +1946,7 @@
       "AI Media Station"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/5616",
-    "lastSeenAt": "2026-12-12T21:39:32.576Z",
+    "lastSeenAt": "2026-12-13T11:47:07.193Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1740,7 +1973,7 @@
       "AI Media Station"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/5616",
-    "lastSeenAt": "2026-12-12T21:39:32.576Z",
+    "lastSeenAt": "2026-12-13T11:47:07.193Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1767,7 +2000,7 @@
       "AI Media Station"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/5616",
-    "lastSeenAt": "2026-12-12T21:39:32.576Z",
+    "lastSeenAt": "2026-12-13T11:47:07.193Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1794,7 +2027,7 @@
       "Cloud Player"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2259",
-    "lastSeenAt": "2026-12-12T21:39:08.502Z",
+    "lastSeenAt": "2026-12-13T11:46:44.439Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1820,7 +2053,7 @@
       "Calibration System"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/5345",
-    "lastSeenAt": "2026-12-12T21:39:34.338Z",
+    "lastSeenAt": "2026-12-13T11:47:08.986Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1847,7 +2080,7 @@
       "CM Series"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/5954",
-    "lastSeenAt": "2026-12-12T21:39:30.816Z",
+    "lastSeenAt": "2026-12-13T11:47:05.448Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1874,7 +2107,7 @@
       "CM Series"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/5954",
-    "lastSeenAt": "2026-12-12T21:39:30.816Z",
+    "lastSeenAt": "2026-12-13T11:47:05.448Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1901,7 +2134,7 @@
       "Software"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1229",
-    "lastSeenAt": "2026-12-12T21:38:41.221Z",
+    "lastSeenAt": "2026-12-13T11:46:17.749Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1928,7 +2161,7 @@
       "Cloud Server"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2299",
-    "lastSeenAt": "2026-12-12T21:39:13.577Z",
+    "lastSeenAt": "2026-12-13T11:46:49.641Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1954,7 +2187,7 @@
       "Media Server"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/502",
-    "lastSeenAt": "2026-12-12T21:39:18.636Z",
+    "lastSeenAt": "2026-12-13T11:46:54.726Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -1980,7 +2213,7 @@
       "Media Server"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1563",
-    "lastSeenAt": "2026-12-12T21:39:20.395Z",
+    "lastSeenAt": "2026-12-13T11:46:56.363Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2006,7 +2239,7 @@
       "Media Server"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/7554",
-    "lastSeenAt": "2026-12-12T21:39:25.551Z",
+    "lastSeenAt": "2026-12-13T11:47:01.510Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "Integrated HDMI IN Input Port",
@@ -2032,7 +2265,7 @@
       "Media Server"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/7497",
-    "lastSeenAt": "2026-12-12T21:39:23.849Z",
+    "lastSeenAt": "2026-12-13T11:46:59.750Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2058,7 +2291,7 @@
       "Media Server"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/7384",
-    "lastSeenAt": "2026-12-12T21:39:22.123Z",
+    "lastSeenAt": "2026-12-13T11:46:58.032Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2085,7 +2318,7 @@
       "AV over IP"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/339",
-    "lastSeenAt": "2026-12-12T21:38:37.786Z",
+    "lastSeenAt": "2026-12-13T11:46:14.372Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2112,7 +2345,7 @@
       "AV over IP"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/339",
-    "lastSeenAt": "2026-12-12T21:38:37.786Z",
+    "lastSeenAt": "2026-12-13T11:46:14.372Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2139,7 +2372,7 @@
       "AV over IP"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2354",
-    "lastSeenAt": "2026-12-12T21:38:39.533Z",
+    "lastSeenAt": "2026-12-13T11:46:16.049Z",
     "specs": {
       "最大带载": "8.8 MILLION PIXELS",
       "输入接口": "-",
@@ -2166,7 +2399,7 @@
       "AV over IP"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2354",
-    "lastSeenAt": "2026-12-12T21:38:39.533Z",
+    "lastSeenAt": "2026-12-13T11:46:16.049Z",
     "specs": {
       "最大带载": "8.8 MILLION PIXELS",
       "输入接口": "-",
@@ -2193,7 +2426,7 @@
       "Receiving Card"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2004",
-    "lastSeenAt": "2026-12-12T21:38:55.014Z",
+    "lastSeenAt": "2026-12-13T11:46:31.198Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2220,7 +2453,7 @@
       "Receiving Card"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1982",
-    "lastSeenAt": "2026-12-12T21:38:53.354Z",
+    "lastSeenAt": "2026-12-13T11:46:29.625Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2247,7 +2480,7 @@
       "Receiving Card"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2004",
-    "lastSeenAt": "2026-12-12T21:38:55.014Z",
+    "lastSeenAt": "2026-12-13T11:46:31.198Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2274,7 +2507,7 @@
       "Software"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/158",
-    "lastSeenAt": "2026-12-12T21:39:27.263Z",
+    "lastSeenAt": "2026-12-13T11:47:03.097Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2301,7 +2534,7 @@
       "Software"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6038",
-    "lastSeenAt": "2026-12-12T21:38:42.906Z",
+    "lastSeenAt": "2026-12-13T11:46:19.228Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2328,7 +2561,7 @@
       "Receiving Card"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1347",
-    "lastSeenAt": "2026-12-12T21:38:51.751Z",
+    "lastSeenAt": "2026-12-13T11:46:27.874Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2355,7 +2588,7 @@
       "Receiving Card"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1347",
-    "lastSeenAt": "2026-12-12T21:38:51.751Z",
+    "lastSeenAt": "2026-12-13T11:46:27.875Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2382,7 +2615,7 @@
       "Receiving Card"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1347",
-    "lastSeenAt": "2026-12-12T21:38:51.751Z",
+    "lastSeenAt": "2026-12-13T11:46:27.875Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2409,7 +2642,7 @@
       "Software"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1632",
-    "lastSeenAt": "2026-12-12T21:38:44.606Z",
+    "lastSeenAt": "2026-12-13T11:46:20.947Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2436,7 +2669,7 @@
       "Software"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/414",
-    "lastSeenAt": "2026-12-12T21:39:16.860Z",
+    "lastSeenAt": "2026-12-13T11:46:52.998Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2463,7 +2696,7 @@
       "Display Quality Test System"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/7328",
-    "lastSeenAt": "2026-12-12T21:39:39.363Z",
+    "lastSeenAt": "2026-12-13T11:47:14.183Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2490,7 +2723,7 @@
       "Cloud Server"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/5992",
-    "lastSeenAt": "2026-12-12T21:39:11.888Z",
+    "lastSeenAt": "2026-12-13T11:46:47.888Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2517,7 +2750,7 @@
       "Software"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/381",
-    "lastSeenAt": "2026-12-12T21:39:01.813Z",
+    "lastSeenAt": "2026-12-13T11:46:37.854Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2544,7 +2777,7 @@
       "Software"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/383",
-    "lastSeenAt": "2026-12-12T21:39:03.479Z",
+    "lastSeenAt": "2026-12-13T11:46:39.441Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2571,7 +2804,7 @@
       "Accessories"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/7362",
-    "lastSeenAt": "2026-12-12T21:39:28.991Z",
+    "lastSeenAt": "2026-12-13T11:47:03.824Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DVI",
@@ -2597,7 +2830,7 @@
       "Calibration System"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/5383",
-    "lastSeenAt": "2026-12-12T21:39:35.980Z",
+    "lastSeenAt": "2026-12-13T11:47:10.768Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2623,7 +2856,7 @@
       "Calibration System"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/5443",
-    "lastSeenAt": "2026-12-12T21:39:37.677Z",
+    "lastSeenAt": "2026-12-13T11:47:12.498Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2650,7 +2883,7 @@
       "Accessories"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/373",
-    "lastSeenAt": "2026-12-12T21:39:00.092Z",
+    "lastSeenAt": "2026-12-13T11:46:36.217Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2677,7 +2910,7 @@
       "Accessories"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/369",
-    "lastSeenAt": "2026-12-12T21:38:58.392Z",
+    "lastSeenAt": "2026-12-13T11:46:34.574Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2704,7 +2937,7 @@
       "Software"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/255",
-    "lastSeenAt": "2026-12-12T21:39:15.261Z",
+    "lastSeenAt": "2026-12-13T11:46:51.272Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -2731,7 +2964,7 @@
       "Sender"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/765",
-    "lastSeenAt": "2026-12-12T21:38:48.202Z",
+    "lastSeenAt": "2026-12-13T11:46:24.379Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DVI, Dual Inputs with Loop, HDMI/DVI video input and loop, USB and LAN port control",
@@ -2758,7 +2991,7 @@
       "Sender"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/345",
-    "lastSeenAt": "2026-12-12T21:38:46.517Z",
+    "lastSeenAt": "2026-12-13T11:46:22.685Z",
     "specs": {
       "最大带载": "8.85 MILLION PIXELS",
       "输入接口": "HDMI2.0, DP1.2, Seamlessly Switching between Dual-4K Inputs, HDMI2.0 and DP1.2 inputs, each with maximum resolution 4096×2160@60Hz",
@@ -2785,7 +3018,7 @@
       "Sender"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/345",
-    "lastSeenAt": "2026-12-12T21:38:46.517Z",
+    "lastSeenAt": "2026-12-13T11:46:22.685Z",
     "specs": {
       "最大带载": "8.85 MILLION PIXELS",
       "输入接口": "HDMI2.0, DP1.2, Seamlessly Switching between Dual-4K Inputs, HDMI2.0 and DP1.2 inputs, each with maximum resolution 4096×2160@60Hz",
@@ -2812,7 +3045,7 @@
       "Sender"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/765",
-    "lastSeenAt": "2026-12-12T21:38:48.202Z",
+    "lastSeenAt": "2026-12-13T11:46:24.379Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DVI, Dual Inputs with Loop, HDMI/DVI video input and loop, USB and LAN port control",
@@ -2839,7 +3072,7 @@
       "Sender"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/765",
-    "lastSeenAt": "2026-12-12T21:38:48.202Z",
+    "lastSeenAt": "2026-12-13T11:46:24.379Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DVI, Dual Inputs with Loop, HDMI/DVI video input and loop, USB and LAN port control",
@@ -2866,7 +3099,7 @@
       "Video Splicer"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2376",
-    "lastSeenAt": "2026-12-12T21:38:11.949Z",
+    "lastSeenAt": "2026-12-13T11:45:51.275Z",
     "specs": {
       "最大带载": "520 MILLION PIXELS",
       "输入接口": "-",
@@ -2893,7 +3126,7 @@
       "Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2058",
-    "lastSeenAt": "2026-12-12T21:38:25.653Z",
+    "lastSeenAt": "2026-12-13T11:46:02.986Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "HDMI 2.0, HDMI1.4, 3G-SDI, DVI",
@@ -2920,7 +3153,7 @@
       "Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1674",
-    "lastSeenAt": "2026-12-12T21:38:23.923Z",
+    "lastSeenAt": "2026-12-13T11:46:01.263Z",
     "specs": {
       "最大带载": "13 MILLION PIXELS",
       "输入接口": "-",
@@ -2947,7 +3180,7 @@
       "Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/2058",
-    "lastSeenAt": "2026-12-12T21:38:25.653Z",
+    "lastSeenAt": "2026-12-13T11:46:02.986Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "HDMI 2.0, HDMI1.4, 3G-SDI, DVI",
@@ -2974,7 +3207,7 @@
       "Video Splicer"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/111",
-    "lastSeenAt": "2026-12-12T21:38:15.337Z",
+    "lastSeenAt": "2026-12-13T11:45:53.048Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DVI, More inputs. Flexible combination, HDMI/DVI/DP/SDI/IP and more inputs, up to 64 outputs, flexible selection",
@@ -3001,7 +3234,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6868",
-    "lastSeenAt": "2026-12-12T21:38:34.339Z",
+    "lastSeenAt": "2026-12-13T11:46:11.311Z",
     "specs": {
       "最大带载": "7.86 MILLION PIXELS",
       "输入接口": "HDMI 2.0, HDMI 1.4, DP 1.2, 1×HDMI 2.0, 1×DP 1.2, 4×HDMI 1.4",
@@ -3028,7 +3261,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6657",
-    "lastSeenAt": "2026-12-12T21:38:30.832Z",
+    "lastSeenAt": "2026-12-13T11:46:08.133Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DP1.2, DVI, Multi-Signal Input, 1×HDMl 2.0, 1×DP1.2, 2×HDMl 1.4, 2×DVI",
@@ -3055,7 +3288,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6757",
-    "lastSeenAt": "2026-12-12T21:38:27.320Z",
+    "lastSeenAt": "2026-12-13T11:46:04.665Z",
     "specs": {
       "最大带载": "26 MILLION PIXELS",
       "输入接口": "HDMI2.0, HDMI1.4, DP1.2, DVI",
@@ -3082,7 +3315,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6704",
-    "lastSeenAt": "2026-12-12T21:38:29.039Z",
+    "lastSeenAt": "2026-12-13T11:46:06.465Z",
     "specs": {
       "最大带载": "17.03 MILLION PIXELS",
       "输入接口": "Effortless USB Playback, Play videos and images from your USB drive. Plug and play, efficient and handy",
@@ -3109,7 +3342,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6474",
-    "lastSeenAt": "2026-12-12T21:38:36.094Z",
+    "lastSeenAt": "2026-12-13T11:46:12.944Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3136,7 +3369,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6757",
-    "lastSeenAt": "2026-12-12T21:38:27.320Z",
+    "lastSeenAt": "2026-12-13T11:46:04.665Z",
     "specs": {
       "最大带载": "26 MILLION PIXELS",
       "输入接口": "HDMI2.0, HDMI1.4, DP1.2, DVI",
@@ -3163,7 +3396,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6474",
-    "lastSeenAt": "2026-12-12T21:38:36.094Z",
+    "lastSeenAt": "2026-12-13T11:46:12.944Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3190,7 +3423,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6565",
-    "lastSeenAt": "2026-12-12T21:38:32.596Z",
+    "lastSeenAt": "2026-12-13T11:46:09.954Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "3G-SDI, Support various HD video input signals, suitable to different scenarios, Free display layout for 3-layer of HD inputs, enabling smooth scaling effect, 3G-SDI input port supports video deinterlacing",
@@ -3217,7 +3450,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6565",
-    "lastSeenAt": "2026-12-12T21:38:32.596Z",
+    "lastSeenAt": "2026-12-13T11:46:09.954Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "3G-SDI, Support various HD video input signals, suitable to different scenarios, Free display layout for 3-layer of HD inputs, enabling smooth scaling effect, 3G-SDI input port supports video deinterlacing",
@@ -3244,7 +3477,7 @@
       "Multimedia Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/6868",
-    "lastSeenAt": "2026-12-12T21:38:34.339Z",
+    "lastSeenAt": "2026-12-13T11:46:11.311Z",
     "specs": {
       "最大带载": "7.86 MILLION PIXELS",
       "输入接口": "HDMI 2.0, HDMI 1.4, DP 1.2, 1×HDMI 2.0, 1×DP 1.2, 4×HDMI 1.4",
@@ -3271,7 +3504,7 @@
       "Super Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1509",
-    "lastSeenAt": "2026-12-12T21:38:22.207Z",
+    "lastSeenAt": "2026-12-13T11:45:59.518Z",
     "specs": {
       "最大带载": "8.8 MILLION PIXELS",
       "输入接口": "HDMI2.0, DP1.2, 12G-SDI, Full 4K Input. 4K Load capacity",
@@ -3298,7 +3531,7 @@
       "Super Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1132",
-    "lastSeenAt": "2026-12-12T21:38:20.506Z",
+    "lastSeenAt": "2026-12-13T11:45:57.833Z",
     "specs": {
       "最大带载": "13 MILLION PIXELS",
       "输入接口": "HDMI2.0, DP1.2, 12G-SDI, Full 4K Input，Ultra 4K Load capacity",
@@ -3325,7 +3558,7 @@
       "Super Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1132",
-    "lastSeenAt": "2026-12-12T21:38:20.506Z",
+    "lastSeenAt": "2026-12-13T11:45:57.833Z",
     "specs": {
       "最大带载": "13 MILLION PIXELS",
       "输入接口": "HDMI2.0, DP1.2, 12G-SDI, Full 4K Input，Ultra 4K Load capacity",
@@ -3352,7 +3585,7 @@
       "Super Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/1049",
-    "lastSeenAt": "2026-12-12T21:38:18.799Z",
+    "lastSeenAt": "2026-12-13T11:45:56.153Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "4K Input and 10G Fiber Port Output",
@@ -3379,7 +3612,7 @@
       "Super Processor"
     ],
     "originUrl": "https://en.colorlightinside.com/product/special/159",
-    "lastSeenAt": "2026-12-12T21:38:17.076Z",
+    "lastSeenAt": "2026-12-13T11:45:54.517Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3407,7 +3640,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=33",
-    "lastSeenAt": "2026-12-12T21:38:02.624Z",
+    "lastSeenAt": "2026-12-13T11:45:42.485Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3438,7 +3671,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=33",
-    "lastSeenAt": "2026-12-12T21:38:02.624Z",
+    "lastSeenAt": "2026-12-13T11:45:42.485Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3469,7 +3702,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=33",
-    "lastSeenAt": "2026-12-12T21:38:02.624Z",
+    "lastSeenAt": "2026-12-13T11:45:42.485Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3500,7 +3733,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=33",
-    "lastSeenAt": "2026-12-12T21:38:02.624Z",
+    "lastSeenAt": "2026-12-13T11:45:42.485Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3531,7 +3764,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=33",
-    "lastSeenAt": "2026-12-12T21:38:02.624Z",
+    "lastSeenAt": "2026-12-13T11:45:42.485Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3562,7 +3795,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=57",
-    "lastSeenAt": "2026-12-12T21:38:02.037Z",
+    "lastSeenAt": "2026-12-13T11:45:41.911Z",
     "specs": {
       "最大带载": "384*256",
       "输入接口": "-",
@@ -3593,7 +3826,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=57",
-    "lastSeenAt": "2026-12-12T21:38:02.037Z",
+    "lastSeenAt": "2026-12-13T11:45:41.911Z",
     "specs": {
       "最大带载": "512*384",
       "输入接口": "-",
@@ -3624,7 +3857,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=57",
-    "lastSeenAt": "2026-12-12T21:38:02.037Z",
+    "lastSeenAt": "2026-12-13T11:45:41.911Z",
     "specs": {
       "最大带载": "512*512",
       "输入接口": "-",
@@ -3655,7 +3888,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=57",
-    "lastSeenAt": "2026-12-12T21:38:02.037Z",
+    "lastSeenAt": "2026-12-13T11:45:41.911Z",
     "specs": {
       "最大带载": "512*384",
       "输入接口": "-",
@@ -3686,7 +3919,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=57",
-    "lastSeenAt": "2026-12-12T21:38:02.037Z",
+    "lastSeenAt": "2026-12-13T11:45:41.911Z",
     "specs": {
       "最大带载": "512*512",
       "输入接口": "-",
@@ -3717,7 +3950,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=48",
-    "lastSeenAt": "2026-12-12T21:37:58.814Z",
+    "lastSeenAt": "2026-12-13T11:45:38.754Z",
     "specs": {
       "最大带载": "141 Million",
       "输入接口": "Video-over-IP MX_1×ST 2110 (100G) MX_1×ST 2110 (25G) MX_2×ST 2110 (25G) 8K@60Hz Level MX_1×DP 1.4 8K@30Hz Level MX_2×HDMI 2.1 MX_2×DP 1.4 MX_1×DP 1.4+1×HDMI 2.1 4K Level MX_4×HDMI 2.0 MX_4×DP 1.2 MX_4×12G-SDI",
@@ -3748,7 +3981,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=38",
-    "lastSeenAt": "2026-12-12T21:38:04.413Z",
+    "lastSeenAt": "2026-12-13T11:45:44.242Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3779,7 +4012,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=38",
-    "lastSeenAt": "2026-12-12T21:38:04.413Z",
+    "lastSeenAt": "2026-12-13T11:45:44.242Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3810,7 +4043,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=38",
-    "lastSeenAt": "2026-12-12T21:38:04.413Z",
+    "lastSeenAt": "2026-12-13T11:45:44.242Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3841,7 +4074,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=38",
-    "lastSeenAt": "2026-12-12T21:38:04.413Z",
+    "lastSeenAt": "2026-12-13T11:45:44.242Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3872,7 +4105,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=38",
-    "lastSeenAt": "2026-12-12T21:38:04.413Z",
+    "lastSeenAt": "2026-12-13T11:45:44.242Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3903,7 +4136,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=38",
-    "lastSeenAt": "2026-12-12T21:38:04.413Z",
+    "lastSeenAt": "2026-12-13T11:45:44.242Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3934,7 +4167,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=38",
-    "lastSeenAt": "2026-12-12T21:38:04.413Z",
+    "lastSeenAt": "2026-12-13T11:45:44.242Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3965,7 +4198,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=39",
-    "lastSeenAt": "2026-12-12T21:38:04.762Z",
+    "lastSeenAt": "2026-12-13T11:45:44.548Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -3996,7 +4229,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=39",
-    "lastSeenAt": "2026-12-12T21:38:04.762Z",
+    "lastSeenAt": "2026-12-13T11:45:44.548Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4027,7 +4260,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=39",
-    "lastSeenAt": "2026-12-12T21:38:04.762Z",
+    "lastSeenAt": "2026-12-13T11:45:44.548Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4058,7 +4291,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=39",
-    "lastSeenAt": "2026-12-12T21:38:04.762Z",
+    "lastSeenAt": "2026-12-13T11:45:44.548Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4089,7 +4322,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=39",
-    "lastSeenAt": "2026-12-12T21:38:04.762Z",
+    "lastSeenAt": "2026-12-13T11:45:44.548Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4120,7 +4353,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=41",
-    "lastSeenAt": "2026-12-12T21:38:05.338Z",
+    "lastSeenAt": "2026-12-13T11:45:45.114Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4151,7 +4384,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=52",
-    "lastSeenAt": "2026-12-12T21:38:04.107Z",
+    "lastSeenAt": "2026-12-13T11:45:43.941Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4182,7 +4415,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=49",
-    "lastSeenAt": "2026-12-12T21:37:59.139Z",
+    "lastSeenAt": "2026-12-13T11:45:39.073Z",
     "specs": {
       "最大带载": "3.9 Million",
       "输入接口": "-",
@@ -4213,7 +4446,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=24",
-    "lastSeenAt": "2026-12-12T21:38:00.011Z",
+    "lastSeenAt": "2026-12-13T11:45:39.917Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4244,7 +4477,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=25",
-    "lastSeenAt": "2026-12-12T21:37:59.723Z",
+    "lastSeenAt": "2026-12-13T11:45:39.631Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4275,7 +4508,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=30",
-    "lastSeenAt": "2026-12-12T21:38:01.740Z",
+    "lastSeenAt": "2026-12-13T11:45:41.618Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DVI IN",
@@ -4306,7 +4539,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=28",
-    "lastSeenAt": "2026-12-12T21:38:00.586Z",
+    "lastSeenAt": "2026-12-13T11:45:40.484Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4337,7 +4570,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=27",
-    "lastSeenAt": "2026-12-12T21:38:00.874Z",
+    "lastSeenAt": "2026-12-13T11:45:40.770Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DVI IN",
@@ -4368,7 +4601,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=26",
-    "lastSeenAt": "2026-12-12T21:38:01.165Z",
+    "lastSeenAt": "2026-12-13T11:45:41.054Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DVI IN",
@@ -4399,7 +4632,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=29",
-    "lastSeenAt": "2026-12-12T21:38:00.298Z",
+    "lastSeenAt": "2026-12-13T11:45:40.201Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "DVI IN",
@@ -4430,7 +4663,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=37",
-    "lastSeenAt": "2026-12-12T21:38:03.819Z",
+    "lastSeenAt": "2026-12-13T11:45:43.657Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4461,7 +4694,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=37",
-    "lastSeenAt": "2026-12-12T21:38:03.819Z",
+    "lastSeenAt": "2026-12-13T11:45:43.657Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4492,7 +4725,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=37",
-    "lastSeenAt": "2026-12-12T21:38:03.819Z",
+    "lastSeenAt": "2026-12-13T11:45:43.657Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4523,7 +4756,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=37",
-    "lastSeenAt": "2026-12-12T21:38:03.819Z",
+    "lastSeenAt": "2026-12-13T11:45:43.657Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4554,7 +4787,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=37",
-    "lastSeenAt": "2026-12-12T21:38:03.819Z",
+    "lastSeenAt": "2026-12-13T11:45:43.657Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4585,7 +4818,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=37",
-    "lastSeenAt": "2026-12-12T21:38:03.819Z",
+    "lastSeenAt": "2026-12-13T11:45:43.657Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4616,7 +4849,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=37",
-    "lastSeenAt": "2026-12-12T21:38:03.819Z",
+    "lastSeenAt": "2026-12-13T11:45:43.657Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4647,7 +4880,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=32",
-    "lastSeenAt": "2026-12-12T21:38:02.920Z",
+    "lastSeenAt": "2026-12-13T11:45:42.773Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4678,7 +4911,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=32",
-    "lastSeenAt": "2026-12-12T21:38:02.920Z",
+    "lastSeenAt": "2026-12-13T11:45:42.773Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4709,7 +4942,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=32",
-    "lastSeenAt": "2026-12-12T21:38:02.920Z",
+    "lastSeenAt": "2026-12-13T11:45:42.773Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4740,7 +4973,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=32",
-    "lastSeenAt": "2026-12-12T21:38:02.920Z",
+    "lastSeenAt": "2026-12-13T11:45:42.773Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4771,7 +5004,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=31",
-    "lastSeenAt": "2026-12-12T21:38:01.451Z",
+    "lastSeenAt": "2026-12-13T11:45:41.334Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4802,7 +5035,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=49",
-    "lastSeenAt": "2026-12-12T21:37:59.139Z",
+    "lastSeenAt": "2026-12-13T11:45:39.073Z",
     "specs": {
       "最大带载": "3.9 Million",
       "输入接口": "-",
@@ -4833,7 +5066,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=49",
-    "lastSeenAt": "2026-12-12T21:37:59.139Z",
+    "lastSeenAt": "2026-12-13T11:45:39.073Z",
     "specs": {
       "最大带载": "35.38 Million (Max)",
       "输入接口": "-",
@@ -4864,7 +5097,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=49",
-    "lastSeenAt": "2026-12-12T21:37:59.139Z",
+    "lastSeenAt": "2026-12-13T11:45:39.073Z",
     "specs": {
       "最大带载": "6.5 Million",
       "输入接口": "-",
@@ -4895,7 +5128,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=49",
-    "lastSeenAt": "2026-12-12T21:37:59.139Z",
+    "lastSeenAt": "2026-12-13T11:45:39.073Z",
     "specs": {
       "最大带载": "9 Million",
       "输入接口": "-",
@@ -4926,7 +5159,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=49",
-    "lastSeenAt": "2026-12-12T21:37:59.139Z",
+    "lastSeenAt": "2026-12-13T11:45:39.073Z",
     "specs": {
       "最大带载": "141 Million (Max)",
       "输入接口": "-",
@@ -4957,7 +5190,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=36",
-    "lastSeenAt": "2026-12-12T21:38:03.223Z",
+    "lastSeenAt": "2026-12-13T11:45:43.073Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -4988,7 +5221,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=43",
-    "lastSeenAt": "2026-12-12T21:38:05.916Z",
+    "lastSeenAt": "2026-12-13T11:45:45.681Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -5019,7 +5252,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=42",
-    "lastSeenAt": "2026-12-12T21:38:05.626Z",
+    "lastSeenAt": "2026-12-13T11:45:45.398Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -5050,7 +5283,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=50",
-    "lastSeenAt": "2026-12-12T21:37:59.434Z",
+    "lastSeenAt": "2026-12-13T11:45:39.348Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -5081,7 +5314,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=40",
-    "lastSeenAt": "2026-12-12T21:38:05.050Z",
+    "lastSeenAt": "2026-12-13T11:45:44.832Z",
     "specs": {
       "最大带载": "-",
       "输入接口": "-",
@@ -5112,7 +5345,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=34",
-    "lastSeenAt": "2026-12-12T21:38:03.531Z",
+    "lastSeenAt": "2026-12-13T11:45:43.374Z",
     "specs": {
       "最大带载": "6.5 million pixels",
       "输入接口": "1× HDMI 2.0（IN&LOOP） 2× HDMI 1.3 1× 3G-SDI（IN&LOOP） 1× 10G OPT Port（OPT1） 1× USB3.0",
@@ -5143,7 +5376,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=34",
-    "lastSeenAt": "2026-12-12T21:38:03.531Z",
+    "lastSeenAt": "2026-12-13T11:45:43.374Z",
     "specs": {
       "最大带载": "13 million pixels",
       "输入接口": "1× 12G-SDI(IN&LOOP) 1× DP 1.2 2× HDM 2.0 4× HDMI 1.3 2× OPT 1× USB3.0",
@@ -5174,7 +5407,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=34",
-    "lastSeenAt": "2026-12-12T21:38:03.531Z",
+    "lastSeenAt": "2026-12-13T11:45:43.374Z",
     "specs": {
       "最大带载": "2.6 million pixels",
       "输入接口": "1× HDMI 2.0（IN&LOOP） 2× HDMI 1.3 1× 3G-SDI（IN&LOOP） 1× 10G OPT Port（OPT1） 1× USB3.0",
@@ -5205,7 +5438,7 @@
       "Processors"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=3&id=34",
-    "lastSeenAt": "2026-12-12T21:38:03.531Z",
+    "lastSeenAt": "2026-12-13T11:45:43.374Z",
     "specs": {
       "最大带载": "3.9 million pixels",
       "输入接口": "1× HDMI 2.0（IN&LOOP） 2× HDMI 1.3 1× 3G-SDI（IN&LOOP） 1× 10G OPT Port（OPT1） 1× USB3.0",
@@ -5236,7 +5469,7 @@
       "LED Control System"
     ],
     "originUrl": "https://www.novastar.tech/product/detail.html?catid=2&id=51",
-    "lastSeenAt": "2026-12-12T21:38:02.324Z",
+    "lastSeenAt": "2026-12-13T11:45:42.191Z",
     "specs": {
       "最大带载": "512×1024",
       "输入接口": "-",
@@ -5266,7 +5499,7 @@
       "CS Series"
     ],
     "originUrl": "https://www.qiangliled.com/cs-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.078Z",
+    "lastSeenAt": "2026-12-13T11:40:15.310Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "1000 x 500 mm",
@@ -5290,7 +5523,7 @@
       "DM Series"
     ],
     "originUrl": "https://www.qiangliled.com/dm-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.523Z",
+    "lastSeenAt": "2026-12-13T11:40:15.746Z",
     "specs": {
       "点间距": "2.6 mm",
       "箱体尺寸": "-",
@@ -5314,7 +5547,7 @@
       "DM Series"
     ],
     "originUrl": "https://www.qiangliled.com/dm-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.523Z",
+    "lastSeenAt": "2026-12-13T11:40:15.746Z",
     "specs": {
       "点间距": "2.9 mm",
       "箱体尺寸": "-",
@@ -5338,7 +5571,7 @@
       "DM Series"
     ],
     "originUrl": "https://www.qiangliled.com/dm-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.523Z",
+    "lastSeenAt": "2026-12-13T11:40:15.746Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "-",
@@ -5362,7 +5595,7 @@
       "DM Series"
     ],
     "originUrl": "https://www.qiangliled.com/dm-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.523Z",
+    "lastSeenAt": "2026-12-13T11:40:15.746Z",
     "specs": {
       "点间距": "4.8 mm",
       "箱体尺寸": "-",
@@ -5386,7 +5619,7 @@
       "CS Series"
     ],
     "originUrl": "https://www.qiangliled.com/cs-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.078Z",
+    "lastSeenAt": "2026-12-13T11:40:15.310Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "1000 x 500 mm",
@@ -5410,7 +5643,7 @@
       "CS Series"
     ],
     "originUrl": "https://www.qiangliled.com/cs-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.078Z",
+    "lastSeenAt": "2026-12-13T11:40:15.310Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "1000 x 500 mm",
@@ -5434,7 +5667,7 @@
       "CS Series"
     ],
     "originUrl": "https://www.qiangliled.com/cs-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.078Z",
+    "lastSeenAt": "2026-12-13T11:40:15.310Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "1000 x 500 mm",
@@ -5458,7 +5691,7 @@
       "P Series"
     ],
     "originUrl": "https://www.qiangliled.com/p-series/",
-    "lastSeenAt": "2026-12-12T21:33:21.219Z",
+    "lastSeenAt": "2026-12-13T11:40:18.408Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -5482,7 +5715,7 @@
       "PM Series"
     ],
     "originUrl": "https://www.qiangliled.com/pm-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.958Z",
+    "lastSeenAt": "2026-12-13T11:40:16.178Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "-",
@@ -5506,7 +5739,7 @@
       "PM Series"
     ],
     "originUrl": "https://www.qiangliled.com/pm-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.958Z",
+    "lastSeenAt": "2026-12-13T11:40:16.178Z",
     "specs": {
       "点间距": "7.8 mm",
       "箱体尺寸": "-",
@@ -5530,7 +5763,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "0.8 mm",
       "箱体尺寸": "-",
@@ -5554,7 +5787,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "0.9 mm",
       "箱体尺寸": "-",
@@ -5578,7 +5811,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "1 mm",
       "箱体尺寸": "-",
@@ -5602,7 +5835,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "1.2 mm",
       "箱体尺寸": "-",
@@ -5626,7 +5859,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "1.3 mm",
       "箱体尺寸": "-",
@@ -5650,7 +5883,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "1.5 mm",
       "箱体尺寸": "-",
@@ -5674,7 +5907,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "1.6 mm",
       "箱体尺寸": "-",
@@ -5698,7 +5931,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "1.8 mm",
       "箱体尺寸": "-",
@@ -5722,7 +5955,7 @@
       "Outdoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.400Z",
+    "lastSeenAt": "2026-12-13T11:40:16.614Z",
     "specs": {
       "点间距": "10 mm",
       "箱体尺寸": "-",
@@ -5746,7 +5979,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "2 mm",
       "箱体尺寸": "-",
@@ -5770,7 +6003,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "2.5 mm",
       "箱体尺寸": "-",
@@ -5794,7 +6027,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "3 mm",
       "箱体尺寸": "-",
@@ -5818,7 +6051,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "3 mm",
       "箱体尺寸": "-",
@@ -5842,7 +6075,7 @@
       "Indoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.190Z",
+    "lastSeenAt": "2026-12-13T11:40:14.443Z",
     "specs": {
       "点间距": "4 mm",
       "箱体尺寸": "-",
@@ -5866,7 +6099,7 @@
       "Outdoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.400Z",
+    "lastSeenAt": "2026-12-13T11:40:16.614Z",
     "specs": {
       "点间距": "5 mm",
       "箱体尺寸": "-",
@@ -5890,7 +6123,7 @@
       "Outdoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.400Z",
+    "lastSeenAt": "2026-12-13T11:40:16.614Z",
     "specs": {
       "点间距": "6 mm",
       "箱体尺寸": "-",
@@ -5914,7 +6147,7 @@
       "Outdoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.400Z",
+    "lastSeenAt": "2026-12-13T11:40:16.614Z",
     "specs": {
       "点间距": "6.6 mm",
       "箱体尺寸": "-",
@@ -5938,7 +6171,7 @@
       "Outdoor Q Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-q-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.400Z",
+    "lastSeenAt": "2026-12-13T11:40:16.614Z",
     "specs": {
       "点间距": "8 mm",
       "箱体尺寸": "-",
@@ -5962,7 +6195,7 @@
       "QM Series"
     ],
     "originUrl": "https://www.qiangliled.com/qm-series/",
-    "lastSeenAt": "2026-12-12T21:33:20.282Z",
+    "lastSeenAt": "2026-12-13T11:40:17.539Z",
     "specs": {
       "点间距": "9 mm",
       "箱体尺寸": "640 x 480 mm",
@@ -5986,7 +6219,7 @@
       "QM Series"
     ],
     "originUrl": "https://www.qiangliled.com/qm-series/",
-    "lastSeenAt": "2026-12-12T21:33:20.282Z",
+    "lastSeenAt": "2026-12-13T11:40:17.539Z",
     "specs": {
       "点间距": "9 mm",
       "箱体尺寸": "640 x 480 mm",
@@ -6010,7 +6243,7 @@
       "Indoor R Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-r-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.635Z",
+    "lastSeenAt": "2026-12-13T11:40:14.877Z",
     "specs": {
       "点间距": "1.5 mm",
       "箱体尺寸": "-",
@@ -6034,7 +6267,7 @@
       "Indoor R Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-r-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.635Z",
+    "lastSeenAt": "2026-12-13T11:40:14.877Z",
     "specs": {
       "点间距": "1.5 mm",
       "箱体尺寸": "-",
@@ -6058,7 +6291,7 @@
       "Indoor R Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-r-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.635Z",
+    "lastSeenAt": "2026-12-13T11:40:14.877Z",
     "specs": {
       "点间距": "1.8 mm",
       "箱体尺寸": "-",
@@ -6082,7 +6315,7 @@
       "Indoor R Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-r-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.635Z",
+    "lastSeenAt": "2026-12-13T11:40:14.877Z",
     "specs": {
       "点间距": "2 mm",
       "箱体尺寸": "-",
@@ -6106,7 +6339,7 @@
       "Indoor R Series"
     ],
     "originUrl": "https://www.qiangliled.com/indoor-r-series/",
-    "lastSeenAt": "2026-12-12T21:33:17.635Z",
+    "lastSeenAt": "2026-12-13T11:40:14.877Z",
     "specs": {
       "点间距": "2.5 mm",
       "箱体尺寸": "-",
@@ -6130,7 +6363,7 @@
       "Outdoor S Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-s-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.841Z",
+    "lastSeenAt": "2026-12-13T11:40:17.103Z",
     "specs": {
       "点间距": "10 mm",
       "箱体尺寸": "-",
@@ -6154,7 +6387,7 @@
       "Outdoor S Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-s-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.841Z",
+    "lastSeenAt": "2026-12-13T11:40:17.103Z",
     "specs": {
       "点间距": "2.5 mm",
       "箱体尺寸": "-",
@@ -6178,7 +6411,7 @@
       "Outdoor S Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-s-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.841Z",
+    "lastSeenAt": "2026-12-13T11:40:17.103Z",
     "specs": {
       "点间距": "3 mm",
       "箱体尺寸": "-",
@@ -6202,7 +6435,7 @@
       "Outdoor S Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-s-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.841Z",
+    "lastSeenAt": "2026-12-13T11:40:17.103Z",
     "specs": {
       "点间距": "4 mm",
       "箱体尺寸": "-",
@@ -6226,7 +6459,7 @@
       "Outdoor S Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-s-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.841Z",
+    "lastSeenAt": "2026-12-13T11:40:17.103Z",
     "specs": {
       "点间距": "5 mm",
       "箱体尺寸": "-",
@@ -6250,7 +6483,7 @@
       "Outdoor S Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-s-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.841Z",
+    "lastSeenAt": "2026-12-13T11:40:17.103Z",
     "specs": {
       "点间距": "6.6 mm",
       "箱体尺寸": "-",
@@ -6274,7 +6507,7 @@
       "Outdoor S Series"
     ],
     "originUrl": "https://www.qiangliled.com/outdoor-s-series/",
-    "lastSeenAt": "2026-12-12T21:33:19.841Z",
+    "lastSeenAt": "2026-12-13T11:40:17.103Z",
     "specs": {
       "点间距": "8 mm",
       "箱体尺寸": "-",
@@ -6298,7 +6531,7 @@
       "CS Series"
     ],
     "originUrl": "https://www.qiangliled.com/cs-series/",
-    "lastSeenAt": "2026-12-12T21:33:18.078Z",
+    "lastSeenAt": "2026-12-13T11:40:15.310Z",
     "specs": {
       "点间距": "3.9 mm",
       "箱体尺寸": "1000 x 500 mm",
@@ -6322,7 +6555,7 @@
       "V Series"
     ],
     "originUrl": "https://www.qiangliled.com/v-series-/",
-    "lastSeenAt": "2026-12-12T21:33:21.694Z",
+    "lastSeenAt": "2026-12-13T11:40:18.848Z",
     "specs": {
       "点间距": "-",
       "箱体尺寸": "-",
@@ -6345,7 +6578,7 @@
       "creative"
     ],
     "originUrl": "https://www.unilumin.com/products/creative/u-natural.html",
-    "lastSeenAt": "2026-12-12T21:32:47.631Z",
+    "lastSeenAt": "2026-12-13T11:39:44.077Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6368,7 +6601,7 @@
       "utv-cinema"
     ],
     "originUrl": "https://www.unilumin.com/products/utv-cinema/ucine.html",
-    "lastSeenAt": "2026-12-12T21:32:57.480Z",
+    "lastSeenAt": "2026-12-13T11:39:52.616Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6391,7 +6624,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/ugm-ii.html",
-    "lastSeenAt": "2026-12-12T21:33:07.079Z",
+    "lastSeenAt": "2026-12-13T11:40:02.299Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6414,7 +6647,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/ugn-ii.html",
-    "lastSeenAt": "2026-12-12T21:33:08.318Z",
+    "lastSeenAt": "2026-12-13T11:40:03.437Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6437,7 +6670,7 @@
       "professional"
     ],
     "originUrl": "https://www.unilumin.com/products/professional/ulw-pro.html",
-    "lastSeenAt": "2026-12-12T21:32:49.141Z",
+    "lastSeenAt": "2026-12-13T11:39:45.277Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6460,7 +6693,7 @@
       "commercial"
     ],
     "originUrl": "https://www.unilumin.com/products/commercial/uky.html",
-    "lastSeenAt": "2026-12-12T21:32:56.282Z",
+    "lastSeenAt": "2026-12-13T11:39:51.374Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6483,7 +6716,7 @@
       "professional"
     ],
     "originUrl": "https://www.unilumin.com/products/professional/umate-lm.html",
-    "lastSeenAt": "2026-12-12T21:32:55.005Z",
+    "lastSeenAt": "2026-12-13T11:39:50.192Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6506,7 +6739,7 @@
       "dooh"
     ],
     "originUrl": "https://www.unilumin.com/products/dooh/umate-lm-o-unilumin-distribution.html",
-    "lastSeenAt": "2026-12-12T21:32:59.829Z",
+    "lastSeenAt": "2026-12-13T11:39:54.946Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6529,7 +6762,7 @@
       "dooh"
     ],
     "originUrl": "https://www.unilumin.com/products/dooh/umate-sf-for-outdoor-unilumin.html",
-    "lastSeenAt": "2026-12-12T21:33:02.179Z",
+    "lastSeenAt": "2026-12-13T11:39:57.313Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6552,7 +6785,7 @@
       "professional"
     ],
     "originUrl": "https://www.unilumin.com/products/professional/umicro.html",
-    "lastSeenAt": "2026-12-12T21:32:42.517Z",
+    "lastSeenAt": "2026-12-13T11:39:39.574Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6575,7 +6808,7 @@
       "professional"
     ],
     "originUrl": "https://www.unilumin.com/products/professional/umini-iii-pro.html",
-    "lastSeenAt": "2026-12-12T21:32:43.783Z",
+    "lastSeenAt": "2026-12-13T11:39:40.719Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6598,7 +6831,7 @@
       "professional"
     ],
     "originUrl": "https://www.unilumin.com/products/professional/umini-p.html",
-    "lastSeenAt": "2026-12-12T21:32:50.441Z",
+    "lastSeenAt": "2026-12-13T11:39:46.433Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6621,7 +6854,7 @@
       "professional"
     ],
     "originUrl": "https://www.unilumin.com/products/professional/umini5w.html",
-    "lastSeenAt": "2026-12-12T21:32:44.959Z",
+    "lastSeenAt": "2026-12-13T11:39:41.907Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6644,7 +6877,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/upad-me-series.html",
-    "lastSeenAt": "2026-12-12T21:33:04.599Z",
+    "lastSeenAt": "2026-12-13T11:39:59.733Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6667,7 +6900,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/upadpro-series.html",
-    "lastSeenAt": "2026-12-12T21:33:03.433Z",
+    "lastSeenAt": "2026-12-13T11:39:58.488Z",
     "specs": {
       "点间距": "1.5mm",
       "箱体尺寸": "500mm × 500mm × 70.1mm",
@@ -6691,7 +6924,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/upadpro-series.html",
-    "lastSeenAt": "2026-12-12T21:33:03.433Z",
+    "lastSeenAt": "2026-12-13T11:39:58.488Z",
     "specs": {
       "点间距": "1.9mm",
       "箱体尺寸": "500mm × 500mm × 70.1mm",
@@ -6715,7 +6948,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/upadpro-series.html",
-    "lastSeenAt": "2026-12-12T21:33:03.433Z",
+    "lastSeenAt": "2026-12-13T11:39:58.488Z",
     "specs": {
       "点间距": "2.6mm",
       "箱体尺寸": "500mm × 500mm × 70.1mm",
@@ -6739,7 +6972,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/urm-iii.html",
-    "lastSeenAt": "2026-12-12T21:33:05.795Z",
+    "lastSeenAt": "2026-12-13T11:40:00.915Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6762,7 +6995,7 @@
       "commercial"
     ],
     "originUrl": "https://www.unilumin.com/products/commercial/uslim-iii.html",
-    "lastSeenAt": "2026-12-12T21:32:51.895Z",
+    "lastSeenAt": "2026-12-13T11:39:47.627Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6785,7 +7018,7 @@
       "commercial"
     ],
     "originUrl": "https://www.unilumin.com/products/commercial/uslim-s2.html",
-    "lastSeenAt": "2026-12-12T21:32:53.748Z",
+    "lastSeenAt": "2026-12-13T11:39:48.904Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6808,7 +7041,7 @@
       "dooh"
     ],
     "originUrl": "https://www.unilumin.com/products/dooh/usurfaceiii-pro-unilumin-outdoor.html",
-    "lastSeenAt": "2026-12-12T21:33:00.989Z",
+    "lastSeenAt": "2026-12-13T11:39:56.090Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6831,7 +7064,7 @@
       "dooh"
     ],
     "originUrl": "https://www.unilumin.com/products/dooh/usurface-pl1.html",
-    "lastSeenAt": "2026-12-12T21:32:58.675Z",
+    "lastSeenAt": "2026-12-13T11:39:53.818Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6854,7 +7087,7 @@
       "utv-cinema"
     ],
     "originUrl": "https://www.unilumin.com/products/utv-cinema/utv-sc-series.html",
-    "lastSeenAt": "2026-12-12T21:33:15.561Z",
+    "lastSeenAt": "2026-12-13T11:40:11.157Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6877,7 +7110,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/xc.html",
-    "lastSeenAt": "2026-12-12T21:33:09.552Z",
+    "lastSeenAt": "2026-12-13T11:40:04.646Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6900,7 +7133,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/xf-series.html",
-    "lastSeenAt": "2026-12-12T21:33:10.738Z",
+    "lastSeenAt": "2026-12-13T11:40:05.940Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6923,7 +7156,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/xs-series.html",
-    "lastSeenAt": "2026-12-12T21:33:14.400Z",
+    "lastSeenAt": "2026-12-13T11:40:09.913Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
@@ -6946,7 +7179,7 @@
       "rental"
     ],
     "originUrl": "https://www.unilumin.com/products/rental/xv-series.html",
-    "lastSeenAt": "2026-12-12T21:33:12.006Z",
+    "lastSeenAt": "2026-12-13T11:40:07.170Z",
     "specs": {
       "箱体尺寸": "-",
       "模组尺寸": "-",
