@@ -1,10 +1,10 @@
 {
   "syncMode": "GitHub Actions 定时同步",
-  "lastUpdatedAt": "2026-12-22T22:52:40.836Z",
+  "lastUpdatedAt": "2026-12-23T04:54:16.280Z",
   "sourceCount": 6,
   "liveSourceCount": 6,
-  "liveProductCount": 267,
+  "liveProductCount": 268,
   "failedSourceCount": 0,
-  "note": "已成功抓取 267 个真实产品，并自动替换同品牌种子数据。",
+  "note": "已成功抓取 268 个真实产品，并自动替换同品牌种子数据。",
   "failures": []
 }
